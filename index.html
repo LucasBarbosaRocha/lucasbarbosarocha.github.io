@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Senior Developer</title>
-  <meta name="description" content="Senior backend developer working with Java, Spring Boot, AWS and Apache Kafka. PhD in Computer Science.">
-  <meta property="og:title" content="Lucas B. C. Rocha | Senior Developer">
-  <meta property="og:description" content="Java microservices, system integrations and distributed systems. PhD in Computer Science.">
+  <meta name="description" content="Senior backend developer working with Java, Spring Boot, Quarkus, AWS and Apache Kafka. PhD in Computer Science.">
+  <meta property="og:title" content="Lucas B. C. Rocha | Senior Backend Developer">
+  <meta property="og:description" content="REST APIs, Java microservices, integrations and distributed systems on AWS. PhD in Computer Science.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="assets/java.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,27 +15,28 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main" data-i18n="t001">Skip to content</a>
 
   <header class="top">
     <a class="brand" href="#main">Lucas B. C. Rocha</a>
-    <nav aria-label="Sections">
-      <a href="#experience">Experience</a>
-      <a href="#research">Research</a>
-      <a href="#code">Code</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+    <nav aria-label="Sections" data-i18n-aria-label="a001">
+      <a href="#experience" data-i18n="t002">Experience</a>
+      <a href="#research" data-i18n="t003">Research</a>
+      <a href="#code" data-i18n="t004">Code</a>
+      <a href="#about" data-i18n="t005">About</a>
+      <a href="#contact" data-i18n="t006">Contact</a>
+      <button class="lang-toggle" type="button" id="lang-toggle" aria-label="Ver em português" lang="pt-BR">PT</button>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow">Senior Backend Developer · Campo Grande/MS · Brasil</p>
-        <h1>I build Java microservices and the integrations that connect them.</h1>
-        <p class="lede">8+ years in software development, 5+ focused on Java. I work on system integrations, solution design and microservices for large corporate systems, using AWS and Apache Kafka. I also hold a PhD in Computer Science, with research on algorithms and graphs.</p>
+        <p class="eyebrow" data-i18n="t007">Senior Backend Developer · Campo Grande/MS · Brasil · UTC-4 · Remote</p>
+        <h1 data-i18n="t008">I build Java microservices and the integrations that connect them.</h1>
+        <p class="lede" data-i18n="t009">5+ years of Java development, plus 6+ years of research in algorithms and optimization. I build REST APIs, microservices and integrations for large enterprise systems in insurance, telecom and the public sector, with Spring Boot, Quarkus, AWS and Kafka, and I chase production issues down to their root cause. I also hold a PhD in Computer Science, with research on algorithms and graphs.</p>
         <div class="actions">
-          <a class="button" href="mailto:lucas.lb.rocha@gmail.com">Email me</a>
+          <a class="button" href="mailto:lucas.lb.rocha@gmail.com" data-i18n="t010">Email me</a>
           <a class="button ghost" href="https://www.linkedin.com/in/lucas-lb-rocha/">LinkedIn</a>
           <a class="button ghost" href="https://github.com/lucas-lb-rocha">GitHub</a>
         </div>
@@ -43,7 +44,7 @@
 
       <figure class="graph">
         <svg viewBox="0 0 260 220" role="img" aria-labelledby="graph-title">
-          <title id="graph-title">De Bruijn graph with four nodes, 00, 01, 10 and 11, connected by eight directed edges</title>
+          <title id="graph-title" data-i18n="t011">De Bruijn graph with four nodes, 00, 01, 10 and 11, connected by eight directed edges</title>
           <defs>
             <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M0 0 10 5 0 10z" class="arrowhead"/>
@@ -66,136 +67,129 @@
             <circle cx="210" cy="112" r="20"/><text x="210" y="117">11</text>
           </g>
         </svg>
-        <figcaption>A De Bruijn graph, the structure at the center of my doctoral research.</figcaption>
+        <figcaption data-i18n="t012">A De Bruijn graph, the structure at the center of my doctoral research.</figcaption>
       </figure>
     </section>
 
     <section id="experience" class="block">
-      <h2>Experience</h2>
+      <h2 data-i18n="t013">Experience</h2>
       <div class="content">
         <article class="role">
           <header>
-            <h3>Senior Software Developer <span>T.O. Brasil · Rio de Janeiro/RJ · Remote</span></h3>
-            <p class="when">Apr 2025 to present</p>
+            <h3 data-i18n="t014">Senior Software Developer <span>T.O. Brasil · Rio de Janeiro/RJ · Remote</span></h3>
+            <p class="when" data-i18n="t015">May 2025 to present</p>
           </header>
-          <p>Allocated to Prudential do Brasil, working on strategic projects focused on system integration and the evolution of corporate microservices.</p>
+          <p data-i18n="t016">Allocated to Prudential do Brasil, building and evolving RESTful APIs and microservices in Java (Spring Boot) and Python for insurance partner integrations.</p>
           <ul>
-            <li>End-to-end integration with Itaú, from requirements gathering and solution design to implementation and evolution.</li>
-            <li>Technical analysis of integrations, identifying architectural gaps and defining solutions for new business partners.</li>
-            <li>Support the Tech Leader on Java microservice decisions and team guidance, including technical coverage during their absence.</li>
-            <li>Maintain and evolve the XP insurance microservice that integrates proposals, policies and payment collections, handling incident analysis, reprocessing and fixes.</li>
-            <li>Investigate incidents and root causes, delivering fixes that reduce recurring bugs and improve service reliability.</li>
-            <li>Use Claude with MCP, creating skills and rules for Java and Spring Boot code generation, repository and Jira integration, and log analysis.</li>
+            <li data-i18n="t017"><strong>Challenge:</strong> Recurring failures in processing proposals, policies and premium collections for XP Seguradora, which always required manual reprocessing. <strong>Solution:</strong> Root cause analysis using Splunk logs and local debugging, which revealed a cache that discarded subsequent Kafka events for the same proposal, even when they carried different statuses requiring different handling. Fully refactored the service to handle each scenario and added end-to-end traceability with a <code>transactionId</code> propagated across the whole transaction. <strong>Result:</strong> Legitimate events were no longer ignored, reducing manual reprocessing, and every request became traceable from start to finish in the logs.</li>
+            <li data-i18n="t018"><strong>Challenge:</strong> Integrating Itaú Seguros life insurance quoting without coupling the partner’s specific rules to internal services. <strong>Solution:</strong> Built a layered architecture from scratch: a generic adapter-base (quotes with a broad set of fields), an adapter-dedicated holding Itaú-specific rules, and an aggregation layer orchestrating the internal services (risk accumulation, quote PDF generation, etc.), which are the only ones with database access. <strong>Result:</strong> Quote flow isolated per partner, with a reusable generic base for onboarding new partners.</li>
+            <li data-i18n="t019">Built the asynchronous Itaú notifier: the adapter-dedicated enqueues the event on SQS, and the notifier fetches the full proposal from Itaú, updates it internally and reports success or failure back to the partner.</li>
+            <li data-i18n="t020">Support technical leadership, helping the team with Java microservice decisions and covering for the Tech Lead when absent.</li>
+            <li data-i18n="t021">Use Claude with MCP, creating skills and rules for Java and Spring Boot code, integrating with repositories and Jira, and analyzing logs.</li>
           </ul>
-          <p class="stack">Java · Spring Boot · Python · Gradle · AWS · Apache Kafka · Oracle · PostgreSQL</p>
+          <p class="stack">Java · Spring Boot · Python · Gradle · AWS · SQS · Apache Kafka · Oracle · PostgreSQL · Splunk</p>
         </article>
 
         <article class="role">
           <header>
-            <h3>Mid-Level Software Developer <span>Inovvati Tecnologia · Campo Grande/MS · Hybrid</span></h3>
-            <p class="when">Dec 2024 to May 2025</p>
+            <h3 data-i18n="t022">Mid-Level Software Developer <span>Inovvati Tecnologia · Campo Grande/MS · Hybrid</span></h3>
+            <p class="when" data-i18n="t023">Dec 2024 to May 2025</p>
           </header>
-          <p>Allocated to Detran-MS, working on corporate systems integrated with legacy systems and contributing to innovation and accessibility initiatives.</p>
+          <p data-i18n="t024">Allocated to Detran-MS, working on enterprise systems integrated with legacy platforms and on accessibility initiatives.</p>
           <ul>
-            <li>Built and maintained Java EE applications integrated with mainframe-based systems.</li>
-            <li>Worked on production systems critical to driver's license (CNH) processes.</li>
-            <li>Used native SQL extensively for features and for Eclipse BIRT reports.</li>
-            <li>Helped design and build a proof of concept using AI and JavaScript to read exams automatically, with natural voice for accessibility.</li>
+            <li data-i18n="t025"><strong>Challenge:</strong> Making exams accessible to students who need to hear the questions during the test. <strong>Solution:</strong> Took part in the “Exam Reader” PoC, using OpenAI Text-to-Speech and JavaScript, building the page that simulates an exam with questions read aloud in a natural-sounding voice. <strong>Result:</strong> PoC presented and demonstrated to Detran-MS management.</li>
+            <li data-i18n="t026">Maintained and evolved, in Java EE, the system operators use to manage the stages of driver's license (CNH) issuance, integrated with mainframe legacy systems and with heavy use of native SQL.</li>
+            <li data-i18n="t027">Created and maintained operational and analytical reports with Eclipse BIRT.</li>
           </ul>
-          <p class="stack">Java EE · SQL · JavaScript · Eclipse BIRT · Mainframe integration</p>
+          <p class="stack" data-i18n="t028">Java EE · SQL · JavaScript · OpenAI TTS · Eclipse BIRT · Mainframe integration</p>
         </article>
 
         <article class="role">
           <header>
-            <h3>Senior Software Developer, previously Mid-Level <span>Canopus · Porto Alegre/RS · Remote</span></h3>
-            <p class="when">Oct 2021 to Nov 2024</p>
+            <h3 data-i18n="t029">Senior Software Developer, previously Mid-Level <span>Canopus · Porto Alegre/RS · Remote</span></h3>
+            <p class="when" data-i18n="t030">Oct 2021 to Nov 2024</p>
           </header>
-          <p>Allocated to Akross in Rio de Janeiro, building backend microservices with intensive use of cloud and messaging. Mid-Level from Oct 2021, Senior from Nov 2023.</p>
+          <p data-i18n="t031">Allocated to Akross, client Claro, building Java microservices (Spring Boot and Quarkus) for Claro's offer subscription solutions. Mid-Level from Oct 2021, Senior from Nov 2023.</p>
           <ul>
-            <li>Built and evolved microservices in Java with Spring Boot and Quarkus.</li>
-            <li>Implemented integrations with DynamoDB, S3, SQS, SNS, Step Functions and EventBridge.</li>
-            <li>Participated in the architectural migration from MVC to Hexagonal Architecture (Clean Architecture).</li>
-            <li>Built complementary services in Go and serverless functions in Python.</li>
-            <li>Continuous deployment through CI/CD with Bitbucket Pipelines.</li>
+            <li data-i18n="t032">Integrated microservices with DynamoDB, S3, SQS, SNS, Step Functions and EventBridge.</li>
+            <li data-i18n="t033"><strong>Challenge:</strong> The operations team had to manually reprocess messages piling up in DLQs. <strong>Solution:</strong> Go PoC of a service that monitors the queues and triggers automatic reprocessing once a message threshold is reached. <strong>Result:</strong> Approved by the team and adopted as the official DLQ reprocessor, eliminating manual reprocessing.</li>
+            <li data-i18n="t034">Implemented an SMS billing service in Quarkus that checks whether the SMS was already sent, checks pending items and validates the allowed sending window before sending. Choosing Quarkus also served to evaluate the framework's performance.</li>
+            <li data-i18n="t035">Experimental implementation of Hexagonal Architecture (Ports &amp; Adapters), serverless functions on AWS Lambda in Python, and CI/CD with Bitbucket Pipelines.</li>
           </ul>
           <p class="stack">Java · Spring Boot · Quarkus · Go · Python · AWS · Bitbucket Pipelines</p>
         </article>
 
         <article class="role">
           <header>
-            <h3>Computer Science Researcher, PhD and Master's <span>UFMS · FACOM · Campo Grande/MS · Hybrid</span></h3>
-            <p class="when">Jan 2018 to Aug 2024</p>
+            <h3 data-i18n="t036">Researcher in Computer Science, PhD and Master's <span>UFMS · Graduate Program in Computer Science · Campo Grande/MS</span></h3>
+            <p class="when" data-i18n="t037">Jan 2018 to Aug 2024</p>
           </header>
-          <p>Research on algorithms and heuristics for graph theory and bioinformatics, with four peer-reviewed publications. See <a href="#research">Research</a> for the papers.</p>
-          <h4 class="stage">PhD researcher <span>Jan 2020 to Aug 2024</span></h4>
+          <p data-i18n="t038">Research on algorithms and heuristics for graph theory and bioinformatics, with three publications at international conferences, one preprint and a teaching internship in Algorithms and Programming I and II. See <a href="#research">Research</a> for the papers.</p>
+          <h4 class="stage" data-i18n="t039">PhD researcher <span>Jan 2020 to Aug 2024</span></h4>
           <ul>
-            <li>Research on the De Bruijn Graph Sequence Mapping Problem, applying algorithms and heuristics from graph theory to bioinformatics.</li>
-            <li>Designed exact algorithms and heuristics and ran computational experiments in C++ and Python.</li>
-            <li>Published at ICCSA 2023 (Springer), plus a 2024 preprint with a polynomial-time algorithm for the problem with changes in the graph.</li>
+            <li data-i18n="t040"><strong>Challenge:</strong> Mapping DNA sequences onto De Bruijn graphs, where exact algorithms ran out of memory or exceeded 24 hours of execution. <strong>Solution:</strong> Proved the equivalence between De Bruijn graphs and simple sequence graphs, which made it possible to implement exact algorithms from the literature, and designed 4 heuristics. Studied an NP-complete variant (changes in the graph), reformulating the problem and implementing a polynomial-time exact algorithm (BMTC, using bipartite matching and the Hungarian algorithm). <strong>Result:</strong> Heuristics that stay within memory limits, with accuracy competitive with BGREAT and BrownieAligner, validated on real NCBI data and published at ICCSA 2023.</li>
           </ul>
-          <h4 class="stage">Master's researcher <span>Jan 2018 to Feb 2020</span></h4>
+          <h4 class="stage" data-i18n="t041">Master's researcher <span>Jan 2018 to Feb 2020</span></h4>
           <ul>
-            <li>Research on the Specific Substring Problem, applying algorithms and heuristics to bioinformatics.</li>
-            <li>Designed algorithms and heuristics and ran computational experiments in C++ and Python.</li>
-            <li>Published at BSB 2018 and IEEE BIBE 2019.</li>
+            <li data-i18n="t042"><strong>Challenge:</strong> Finding DNA substrings specific to a group of sequences, which act as signatures to tell groups apart, tolerating up to k mismatches (Hamming distance), where the exact solution had a high computational cost. <strong>Solution:</strong> Heuristics that compute only part of the comparison matrix, and parallel processing on a cluster with MPI (C++). <strong>Result:</strong> Reduced cost of the exact solution, with results published at BSB 2018 and IEEE BIBE 2019.</li>
           </ul>
-          <p class="stack">C++ · Python · Algorithms · Heuristics · Graph theory · Bioinformatics · Scientific writing</p>
+          <p class="stack" data-i18n="t043">C++ · MPI · Python · Algorithms · Heuristics · Graph theory · Bioinformatics · Scientific writing</p>
         </article>
 
         <details class="earlier">
-          <summary>Earlier roles and academic activities, 2011 to 2017</summary>
-          <h4 class="group">Academic</h4>
+          <summary data-i18n="t044">Earlier roles and academic activities, 2011 to 2017</summary>
+          <h4 class="group" data-i18n="t045">Academic</h4>
           <dl>
-            <dt>Teaching assistant, FACOM-UFMS, Sep to Dec 2017</dt><dd>Volunteer in Formal Languages and Automata: helped students with exercise lists and theory, and supported the professor in classes and assessments.</dd>
-            <dt>Event organization volunteer, FACOM-UFMS, Sep to Dec 2017</dt><dd>Logistics, scheduling and promotion for the V Ciclo de Palestras.</dd>
-            <dt>Volunteer teaching assistant, DESTACOM, FACOM-UFMS, Apr to Dec 2015</dt><dd>Taught programming logic to public and private school students with CS Unplugged and an introduction to Python.</dd>
-            <dt>Scholarship holder, PET Sistemas, UFMS, Nov 2014 to Dec 2017</dt><dd>Research on software registration in Brasil, teaching assistant in Algorithms and Programming and Object-Oriented Programming I, Redmine on Ubuntu Server, and Rocks Cluster installation and maintenance.</dd>
+            <dt data-i18n="t046">Teaching assistant, FACOM-UFMS, Sep to Dec 2017</dt><dd data-i18n="t047">Volunteer in Formal Languages and Automata: helped students with exercise lists and theory, and supported the professor in classes and assessments.</dd>
+            <dt data-i18n="t048">Event organization volunteer, FACOM-UFMS, Sep to Dec 2017</dt><dd data-i18n="t049">Logistics, scheduling and promotion for the V Ciclo de Palestras.</dd>
+            <dt data-i18n="t050">Volunteer tutor, DESTACOM, FACOM-UFMS, Jan to Dec 2015</dt><dd data-i18n="t051">Taught programming logic to public and private school students with CS Unplugged and an introduction to Python.</dd>
+            <dt data-i18n="t052">Scholarship holder, PET Sistemas, UFMS, Nov 2014 to Dec 2017</dt><dd data-i18n="t053">Research on software registration in Brasil, teaching assistant in Algorithms and Programming and Object-Oriented Programming I, Redmine on Ubuntu Server, and Rocks Cluster (Hadoop) installation and maintenance.</dd>
           </dl>
-          <h4 class="group">Professional</h4>
+          <h4 class="group" data-i18n="t054">Professional</h4>
           <dl>
-            <dt>Intern, LEDES, May to Sep 2016</dt><dd>Web development with the XML-based Titan framework.</dd>
-            <dt>Bitsis, Aug 2013 to Aug 2014</dt><dd>IT intern from Aug 2013, then Junior Software Developer from Dec 2013. .NET systems, Crystal Reports and SQL Server on corporate projects.</dd>
-            <dt>Grupo Plaenge, Dec 2012 to Jul 2013</dt><dd>IT intern: user support, computer maintenance and network troubleshooting.</dd>
-            <dt>Viação Cruzeiro do Sul, Feb to Dec 2012</dt><dd>Technical support apprentice: computer maintenance, help for employees, and support for IT and infrastructure routines.</dd>
-            <dt>Coca-Cola FEMSA, Feb 2011 to Jan 2012</dt><dd>Human resources apprentice through SENAI-MS, registering employees in benefit services.</dd>
+            <dt data-i18n="t055">Intern, LEDES, May to Sep 2016</dt><dd data-i18n="t056">Web development with the XML-based Titan framework.</dd>
+            <dt data-i18n="t057">Bitsis, Aug 2013 to Aug 2014</dt><dd data-i18n="t058">Software development intern from Aug 2013, building new applications, then Junior Software Developer from Dec 2013. Developed and maintained enterprise systems in .NET and SQL Server, and built Crystal Reports reports for Fiat Enzo.</dd>
+            <dt data-i18n="t059">Grupo Plaenge, Dec 2012 to Jul 2013</dt><dd data-i18n="t060">IT intern: user support, computer maintenance and network troubleshooting.</dd>
+            <dt data-i18n="t061">Viação Cruzeiro do Sul, Feb to Dec 2012</dt><dd data-i18n="t062">Technical support apprentice: computer maintenance, help for employees, and support for IT and infrastructure routines.</dd>
+            <dt data-i18n="t063">Coca-Cola FEMSA, Feb 2011 to Jan 2012</dt><dd data-i18n="t064">Human resources apprentice through SENAI-MS, registering employees in benefit services.</dd>
           </dl>
         </details>
       </div>
     </section>
 
     <section id="skills" class="block">
-      <h2>Toolbox</h2>
+      <h2 data-i18n="t066">Toolbox</h2>
       <div class="content skills">
-        <div><h3>Backend</h3><p>Java, Spring Boot, Quarkus, Java EE, REST APIs, microservices, Gradle</p></div>
-        <div><h3>Architecture</h3><p>Hexagonal Architecture, Clean Architecture, system integration, solution design</p></div>
-        <div><h3>Cloud and operations</h3><p>AWS, Linux, Docker, Bitbucket Pipelines, Rancher, Kibana, Dynatrace</p></div>
-        <div><h3>Data and messaging</h3><p>Apache Kafka, SQS, SNS, Oracle, PostgreSQL, DynamoDB, SQL</p></div>
-        <div><h3>Programming languages</h3><p>Java, Python, Go, C++, C, JavaScript</p></div>
-        <div><h3>AI-assisted development</h3><p>Claude Code, MCP integrations, Cursor, custom skills and rules for Java and Spring Boot</p></div>
-        <div><h3>Research</h3><p>Algorithms, heuristics, graph theory, bioinformatics</p></div>
+        <div><h3>Backend</h3><p data-i18n="t067">Java, Spring Boot, Quarkus, Java EE, REST APIs, microservices, Gradle</p></div>
+        <div><h3 data-i18n="t068">Architecture</h3><p data-i18n="t069">Microservices, REST APIs, Hexagonal Architecture, asynchronous messaging, observability, system integration, solution design</p></div>
+        <div><h3 data-i18n="t070">Cloud and operations</h3><p>AWS (Lambda, S3, DynamoDB, SQS, SNS, Step Functions, EventBridge), Linux, Docker, Git, Bitbucket Pipelines, Rancher, Splunk, Kibana, Dynatrace</p></div>
+        <div><h3 data-i18n="t071">Data and messaging</h3><p>Apache Kafka, SQS, SNS, PostgreSQL, Oracle, SQL Server, DynamoDB, SQL</p></div>
+        <div><h3 data-i18n="t072">Programming languages</h3><p>Java, Python, Go, C++, C, JavaScript</p></div>
+        <div><h3 data-i18n="t073">AI-assisted development</h3><p data-i18n="t074">Claude Code, MCP integrations, Cursor, custom skills and rules for Java and Spring Boot, AI-assisted log and incident analysis</p></div>
+        <div><h3 data-i18n="t075">Research</h3><p data-i18n="t076">Algorithms, heuristics, optimization, graph theory, bioinformatics, parallel computing with MPI</p></div>
       </div>
     </section>
 
     <section id="research" class="block">
-      <h2>Research</h2>
+      <h2 data-i18n="t077">Research</h2>
       <div class="content">
-        <p class="intro">Master's and PhD at UFMS on sequence problems in bioinformatics, developing algorithms and running computational experiments in C++ and Python.</p>
+        <p class="intro" data-i18n="t078">Master's and PhD at UFMS on sequence problems in bioinformatics, developing algorithms and running computational experiments in C++ and Python.</p>
         <ol class="papers">
           <li>
             <span class="year">2024</span>
-            <div><a href="https://www.biorxiv.org/content/10.1101/2024.02.15.580401v2">The De Bruijn Graph Sequence Mapping Problem with Changes in the Graph</a><p>bioRxiv preprint. Reformulates the problem so a polynomial-time algorithm applies.</p></div>
+            <div><a href="https://www.biorxiv.org/content/10.1101/2024.02.15.580401v2">The De Bruijn Graph Sequence Mapping Problem with Changes in the Graph</a><p data-i18n="t079">bioRxiv preprint. Reformulates the problem so a polynomial-time algorithm applies.</p></div>
           </li>
           <li>
             <span class="year">2023</span>
-            <div><a href="https://link.springer.com/chapter/10.1007/978-3-031-36805-9_11">Heuristics for the de Bruijn Graph Sequence Mapping Problem</a><p>23rd International Conference on Computational Science and its Applications (ICCSA), Springer. <a class="quiet" href="https://www.biorxiv.org/content/10.1101/2023.02.05.527069v3">Preprint</a></p></div>
+            <div><a href="https://link.springer.com/chapter/10.1007/978-3-031-36805-9_11">Heuristics for the de Bruijn Graph Sequence Mapping Problem</a><p data-i18n="t080">23rd International Conference on Computational Science and its Applications (ICCSA), Springer. <a class="quiet" href="https://www.biorxiv.org/content/10.1101/2023.02.05.527069v3">Preprint</a></p></div>
           </li>
           <li>
             <span class="year">2019</span>
-            <div><a href="https://ieeexplore.ieee.org/document/8941997">Heuristics for the Specific Substring Problem with Hamming Distance</a><p>19th IEEE International Conference on Bioinformatics and Bioengineering (BIBE), Athens, Greece.</p></div>
+            <div><a href="https://ieeexplore.ieee.org/document/8941997">Heuristics for the Specific Substring Problem with Hamming Distance</a><p data-i18n="t081">19th IEEE International Conference on Bioinformatics and Bioengineering (BIBE), Athens, Greece.</p></div>
           </li>
           <li>
             <span class="year">2018</span>
-            <div><a href="https://sol.sbc.org.br/index.php/bsb_estendido/article/view/8801">Specific Substring Problem: an application in bioinformatics</a><p>Short paper, 11th Brazilian Symposium on Bioinformatics (BSB), Niterói, Brasil.</p></div>
+            <div><a href="https://sol.sbc.org.br/index.php/bsb_estendido/article/view/8801">Specific Substring Problem: an application in bioinformatics</a><p data-i18n="t082">Short paper, 11th Brazilian Symposium on Bioinformatics (BSB), Niterói, Brasil.</p></div>
           </li>
         </ol>
         <p class="profiles"><a href="https://orcid.org/0000-0002-9606-2569">ORCID</a> <a href="http://lattes.cnpq.br/9266478603595600">Lattes</a> <a href="https://judge.beecrowd.com/pt/profile/26795">Beecrowd</a></p>
@@ -203,81 +197,81 @@
     </section>
 
     <section id="code" class="block">
-      <h2>Code</h2>
+      <h2 data-i18n="t083">Code</h2>
       <div class="content">
-        <h3 class="sub">Research software</h3>
+        <h3 class="sub" data-i18n="t084">Research software</h3>
         <div class="repos">
           <a class="repo" href="https://github.com/LucasBarbosaRocha/PMSB">
             <strong>PMSB</strong><span class="lang">C++</span>
-            <p>Doctoral work on mapping sequences onto De Bruijn graphs: an exact algorithm with four heuristics, plus a polynomial exact algorithm for changes in the graph.</p>
+            <p data-i18n="t085">Doctoral work on mapping sequences onto De Bruijn graphs: an exact algorithm with four heuristics, plus a polynomial exact algorithm for changes in the graph.</p>
           </a>
           <a class="repo" href="https://github.com/LucasBarbosaRocha/SSP">
             <strong>SSP</strong><span class="lang">C++</span>
-            <p>Master's work on the Specific Substring Problem.</p>
+            <p data-i18n="t086">Master's work on the Specific Substring Problem.</p>
           </a>
           <a class="repo" href="https://github.com/LucasBarbosaRocha/PyMeShClust">
             <strong>PyMeShClust</strong><span class="lang">Python</span>
-            <p>Alignment-free DNA clustering with mean shift, built to compare against its sibling, <em>PyKmClust</em>.</p>
+            <p data-i18n="t087">Alignment-free DNA clustering with mean shift, built to compare against its sibling, <em>PyKmClust</em>.</p>
           </a>
           <a class="repo" href="https://github.com/LucasBarbosaRocha/PyKmClust">
             <strong>PyKmClust</strong><span class="lang">Python</span>
-            <p>The same clustering problem solved with k-means over k-mer frequency vectors.</p>
+            <p data-i18n="t088">The same clustering problem solved with k-means over k-mer frequency vectors.</p>
           </a>
         </div>
 
-        <h3 class="sub">Study projects, built while following courses</h3>
+        <h3 class="sub" data-i18n="t089">Study projects, built while following courses</h3>
         <ul class="studies">
-          <li><a href="https://github.com/lucas-lb-rocha/hexagonal">hexagonal</a> Hexagonal Architecture project structure with Spring Boot</li>
-          <li><a href="https://github.com/lucas-lb-rocha/apache-kafka">apache-kafka</a> String and JSON producers and consumers with Spring Boot</li>
-          <li><a href="https://github.com/lucas-lb-rocha/Quarkus-social">Quarkus-social</a> Users and posts API with Quarkus</li>
-          <li><a href="https://github.com/lucas-lb-rocha/parking">parking</a> Parking space allocation API with Spring Boot</li>
-          <li><a href="https://github.com/lucas-lb-rocha/dev-book-api">dev-book-api</a> and <a href="https://github.com/lucas-lb-rocha/dev-book-application-web">web app</a> Social network API and client in Go</li>
+          <li data-i18n="t090"><a href="https://github.com/lucas-lb-rocha/hexagonal">hexagonal</a> Hexagonal Architecture project structure with Spring Boot</li>
+          <li data-i18n="t091"><a href="https://github.com/lucas-lb-rocha/apache-kafka">apache-kafka</a> String and JSON producers and consumers with Spring Boot</li>
+          <li data-i18n="t092"><a href="https://github.com/lucas-lb-rocha/Quarkus-social">Quarkus-social</a> Users and posts API with Quarkus</li>
+          <li data-i18n="t093"><a href="https://github.com/lucas-lb-rocha/parking">parking</a> Parking space allocation API with Spring Boot</li>
+          <li data-i18n="t094"><a href="https://github.com/lucas-lb-rocha/dev-book-api">dev-book-api</a> and <a href="https://github.com/lucas-lb-rocha/dev-book-application-web">web app</a> Social network API and client in Go</li>
         </ul>
       </div>
     </section>
 
     <section id="education" class="block">
-      <h2>Education</h2>
+      <h2 data-i18n="t095">Education</h2>
       <div class="content">
         <dl class="education">
-          <dt>PhD in Computer Science, UFMS <span>Mar 2020 to Aug 2024</span></dt><dd>Approaches to the De Bruijn Graph Sequence Mapping Problem. CAPES scholarship, 2020 to 2021. Advisors: Francisco Eloi Soares de Araújo and Said Sadique Adi.</dd>
-          <dt>Master's in Computer Science, UFMS <span>2018 to 2020</span></dt><dd>Approaches to the Specific Substring Selection Problem using Hamming Distance. CAPES scholarship, 2018 to 2019. Same advisors.</dd>
-          <dt>Bachelor's in Information Systems, UFMS <span>2014 to 2017</span></dt><dd>The problem of selecting specific primers using Hamming distance. PET scholarship, programming challenges and the SBC 2017 programming marathon.</dd>
-          <dt>Systems Analysis and Development, Uniderp <span>2012 to 2013</span></dt><dd>Not completed. Took part in the programming marathon.</dd>
-          <dt>Technical course in Computer Science, E.E. Waldemir Barros da Silva <span>2008 to 2011</span></dt><dd>Integrated with high school. Participated in the Brazilian Olympiad in Informatics.</dd>
+          <dt data-i18n="t096">PhD in Computer Science, UFMS <span>Mar 2020 to Aug 2024</span></dt><dd data-i18n="t097">Approaches to the De Bruijn Graph Sequence Mapping Problem. CAPES scholarship, 2020 to 2021. Advisors: Francisco Eloi Soares de Araújo and Said Sadique Adi.</dd>
+          <dt data-i18n="t098">Master's in Computer Science, UFMS <span>2018 to 2020</span></dt><dd data-i18n="t099">Approaches to the Specific Substring Selection Problem using Hamming Distance. CAPES scholarship, 2018 to 2019. Same advisors.</dd>
+          <dt data-i18n="t100">Bachelor's in Information Systems, UFMS <span>2014 to 2018</span></dt><dd data-i18n="t101">The problem of selecting specific primers using Hamming distance. PET scholarship, programming challenges and the SBC 2017 programming marathon.</dd>
+          <dt data-i18n="t102">Systems Analysis and Development, Uniderp <span>2012 to 2013</span></dt><dd data-i18n="t103">Not completed. Took part in the programming marathon.</dd>
+          <dt data-i18n="t104">Technical course in Computer Science, E.E. Waldemir Barros da Silva <span>2008 to 2011</span></dt><dd data-i18n="t105">Integrated with high school. Participated in the Brazilian Olympiad in Informatics.</dd>
         </dl>
       </div>
     </section>
 
     <section id="credentials" class="block">
-      <h2>Credentials</h2>
+      <h2 data-i18n="t106">Credentials</h2>
       <div class="content skills">
-        <div><h3>Anthropic, Jun 2026</h3><p>Claude 101, Claude Code 101, Claude Platform 101</p></div>
-        <div><h3>Udemy, 2024</h3><p>Hexagonal Architecture, Apache Kafka, REST APIs with Spring Boot, Quarkus, Golang</p></div>
-        <div><h3>Programming contests</h3><p>ICPC programming marathon, 2017. SBC parallel programming marathon, 2019.</p></div>
-        <div><h3>Spoken languages</h3><p>English: intermediate, Duolingo 129 (Jun 2026). French: basic, Duolingo 14 (Oct 2026).</p></div>
+        <div><h3 data-i18n="t107">Anthropic, Jun 2026</h3><p>Claude 101, Claude Code 101, Claude Platform 101</p></div>
+        <div><h3>Udemy, 2024</h3><p data-i18n="t108">Hexagonal Architecture, Apache Kafka, REST APIs with Spring Boot, Quarkus, Golang</p></div>
+        <div><h3 data-i18n="t109">Programming contests</h3><p data-i18n="t110">ICPC programming marathon, 2017. SBC parallel programming marathon, 2019.</p></div>
+        <div><h3 data-i18n="t111">Spoken languages</h3><p data-i18n="t112">English: intermediate, Duolingo 129 (Jun 2026). French: basic, Duolingo 14 (Oct 2026).</p></div>
       </div>
     </section>
 
     <section id="about" class="block">
-      <h2>About me</h2>
+      <h2 data-i18n="t113">About me</h2>
       <div class="content about">
-        <img src="assets/lucas.jpg" width="640" height="640" loading="lazy" alt="Lucas sitting at home, holding a small brown dog in his arms">
+        <img src="assets/lucas.jpg" width="640" height="640" loading="lazy" alt="Lucas sitting at home, holding a small brown dog in his arms" data-i18n-alt="a002">
         <div>
-          <p class="big-quote">I turn tereré into code.</p>
-          <p>Outside of work, I love animals and I'm an aspiring amateur cellist.</p>
+          <p class="big-quote" data-i18n="t114">I turn tereré into code.</p>
+          <p data-i18n="t115">Outside of work, I love animals and I'm an aspiring amateur cellist.</p>
         </div>
       </div>
     </section>
 
     <section id="contact" class="block closing">
-      <h2>Contact</h2>
+      <h2 data-i18n="t116">Contact</h2>
       <div class="content">
         <p class="big"><a href="mailto:lucas.lb.rocha@gmail.com">lucas.lb.rocha@gmail.com</a></p>
         <p class="profiles">
           <a href="https://www.linkedin.com/in/lucas-lb-rocha/">LinkedIn</a>
-          <a href="https://github.com/lucas-lb-rocha">GitHub, personal</a>
-          <a href="https://github.com/LucasBarbosaRocha">GitHub, academic</a>
+          <a href="https://github.com/lucas-lb-rocha" data-i18n="t117">GitHub, personal</a>
+          <a href="https://github.com/LucasBarbosaRocha" data-i18n="t118">GitHub, academic</a>
         </p>
       </div>
     </section>
@@ -285,6 +279,8 @@
 
   <footer class="foot">
     <p>Lucas Barbosa Carinhanha Rocha</p>
+    <p class="cv" data-i18n="t065">Download my CV: <a href="assets/curriculo_lucas_english.pdf" download="Lucas_Rocha_CV_EN.pdf" hreflang="en">English</a> and <a href="assets/curriculo_lucas_carinhanha.pdf" download="Lucas_Rocha_CV_PT.pdf" hreflang="pt-BR">Portuguese</a></p>
   </footer>
+  <script src="i18n.js"></script>
 </body>
 </html>
