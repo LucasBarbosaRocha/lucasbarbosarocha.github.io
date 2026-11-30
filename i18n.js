@@ -91,6 +91,8 @@
   "t086": "Trabalho de mestrado sobre o Specific Substring Problem.",
   "t087": "Agrupamento de DNA sem alinhamento com mean shift, criado para comparação com o projeto irmão, <em>PyKmClust</em>.",
   "t088": "O mesmo problema de agrupamento resolvido com k-means sobre vetores de frequência de k-mers.",
+  "rs-demo": "Ver simulação →",
+  "rs-code": "Código-fonte",
   "t089": "Projetos de estudo, feitos durante cursos",
   "t090": "<a href=\"https://github.com/lucas-lb-rocha/hexagonal\">hexagonal</a> Estrutura de projeto com Arquitetura Hexagonal e Spring Boot",
   "t091": "<a href=\"https://github.com/lucas-lb-rocha/apache-kafka\">apache-kafka</a> Produtores e consumidores de String e JSON com Spring Boot",
@@ -172,6 +174,10 @@
     button.textContent = m.toggle;
     button.setAttribute('lang', m.toggleLang);
     button.setAttribute('aria-label', m.toggleLabel);
+    // the demos read ?lang=pt, so they open in the same language as this page
+    document.querySelectorAll('a[data-demo]').forEach(function (a) {
+      a.href = a.href.split('?')[0] + (pt ? '?lang=pt' : '');
+    });
     current = lang;
   }
 
