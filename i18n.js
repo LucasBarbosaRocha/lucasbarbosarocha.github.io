@@ -176,7 +176,7 @@
     button.setAttribute('aria-label', m.toggleLabel);
     // the demos read ?lang=pt, so they open in the same language as this page
     document.querySelectorAll('a[data-demo]').forEach(function (a) {
-      a.href = a.href.split('?')[0] + (pt ? '?lang=pt' : '');
+      a.href = a.href.split('?')[0] + (pt ? '?lang=pt' : '?lang=en');
     });
     current = lang;
   }
