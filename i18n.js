@@ -100,7 +100,7 @@
   "t093": "<a href=\"https://github.com/lucas-lb-rocha/parking\">parking</a> API de alocação de vagas de estacionamento com Spring Boot",
   "t094": "<a href=\"https://github.com/lucas-lb-rocha/dev-book-api\">dev-book-api</a> e <a href=\"https://github.com/lucas-lb-rocha/dev-book-application-web\">aplicação web</a> API de rede social e cliente em Go",
   "t095": "Formação",
-  "t096": "Doutorado em Ciência da Computação, UFMS <span>mar 2020 a ago 2024</span>",
+  "t096": "Doutorado em Ciência da Computação, UFMS <span>2020 a 2024</span>",
   "t097": "Abordagens para o Problema de Mapeamento de Sequências em Grafos de De Bruijn. Bolsa CAPES, 2020 a 2021. Orientadores: Francisco Eloi Soares de Araújo e Said Sadique Adi.",
   "t098": "Mestrado em Ciência da Computação, UFMS <span>2018 a 2020</span>",
   "t099": "Abordagens para o Problema de Seleção de Substrings Específicas usando Distância de Hamming. Bolsa CAPES, 2018 a 2019. Mesmos orientadores.",
