@@ -272,7 +272,15 @@
     <section id="about" class="block">
       <h2 data-i18n="t113">About me</h2>
       <div class="content about">
-        <img src="assets/lucas.jpg" width="640" height="640" loading="lazy" alt="Lucas sitting at home, holding a small brown dog in his arms" data-i18n-alt="a002">
+        <div class="photos" data-photos>
+          <img src="assets/terere.jpeg" width="640" height="640" loading="lazy" alt="Lucas outdoors by a farm fence, wearing sunglasses and holding a cup of tereré" data-i18n-alt="a003">
+          <img src="assets/lucas.jpg" width="640" height="640" loading="lazy" alt="Lucas sitting at home, holding a small brown dog in his arms" data-i18n-alt="a002" hidden>
+          <img src="assets/dogs.jpg" width="900" height="1600" loading="lazy" alt="Two dogs sitting on a tiled floor, a small one in a patterned vest and a big one in a navy hoodie" data-i18n-alt="a004" hidden style="object-position: 50% 65%">
+          <img src="assets/nos-web.jpg" width="900" height="1599" loading="lazy" alt="Lucas in a suit next to his wife in a long green dress" data-i18n-alt="a005" hidden style="object-position: 50% 10%">
+          <img src="assets/cello.jpeg" width="900" height="1600" loading="lazy" alt="Lucas standing at home next to his cello in an open case" data-i18n-alt="a007" hidden style="object-position: 50% 15%">
+          <button type="button" class="photos-next" aria-label="Next photo" data-i18n-aria-label="a006">&#8250;</button>
+          <span class="photos-count" aria-live="polite">1 / 5</span>
+        </div>
         <div>
           <p class="big-quote" data-i18n="t114">I turn tereré into code.</p>
           <p data-i18n="t115">Outside of work, I love animals and I'm an aspiring amateur cellist.</p>
@@ -298,5 +306,19 @@
     <p class="cv" data-i18n="t065">Download my CV: <a href="assets/curriculo_lucas_english.pdf" download="Lucas_Rocha_CV_EN.pdf" hreflang="en">English</a> and <a href="assets/curriculo_lucas_carinhanha.pdf" download="Lucas_Rocha_CV_PT.pdf" hreflang="pt-BR">Portuguese</a></p>
   </footer>
   <script src="i18n.js"></script>
+  <script>
+    // About me photos: one at a time, the arrow shows the next and loops back to the first.
+    document.querySelectorAll('[data-photos]').forEach(function (box) {
+      var imgs = box.querySelectorAll('img');
+      var count = box.querySelector('.photos-count');
+      var i = 0;
+      box.querySelector('.photos-next').addEventListener('click', function () {
+        imgs[i].hidden = true;
+        i = (i + 1) % imgs.length;
+        imgs[i].hidden = false;
+        count.textContent = (i + 1) + ' / ' + imgs.length;
+      });
+    });
+  </script>
 </body>
 </html>

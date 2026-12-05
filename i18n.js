@@ -124,7 +124,12 @@
   "t117": "GitHub, pessoal",
   "t118": "GitHub, acadêmico",
   "a001": "Seções",
-  "a002": "Lucas sentado em casa, segurando um cachorrinho marrom no colo"
+  "a002": "Lucas sentado em casa, segurando um cachorrinho marrom no colo",
+  "a003": "Lucas ao ar livre junto a uma cerca de fazenda, de óculos escuros, segurando um copo de tereré",
+  "a004": "Dois cachorros sentados no piso, um pequeno de colete estampado e um grande de moletom azul-marinho",
+  "a005": "Lucas de terno ao lado da esposa, de vestido longo verde",
+  "a006": "Próxima foto",
+  "a007": "Lucas em pé em casa, ao lado do seu violoncelo no estojo aberto"
 };
 
   var META = {
